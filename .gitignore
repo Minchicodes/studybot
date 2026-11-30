@@ -30,7 +30,6 @@ dist/
 Thumbs.db
 
 # Local study material and generated indexes
-data/raw/
 data/archive/
 data/processed/
 data/vector_store/
